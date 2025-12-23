@@ -1,9 +1,10 @@
-##Password Strength Analyzer & Wordlist Generator
-#Description
+#Password Strength Analyzer & Wordlist Generator
+
+##Description
 
 This project is a Python-based application that analyzes password strength and generates custom wordlists using user-provided information. It is designed for educational and cybersecurity awareness purposes only.
 
-#Features
+##Features
 
 Password strength analysis
 
@@ -15,7 +16,7 @@ Export wordlist as .txt file
 
 Simple Tkinter GUI
 
-#Tools Used
+##Tools Used
 
 Python
 
